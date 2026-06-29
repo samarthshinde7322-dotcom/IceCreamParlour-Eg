@@ -1,0 +1,48 @@
+.mapStore {
+    width: 100%;
+    height: 320px;
+    border: 1px solid var(--sam-border);
+    border-radius: 10px;
+}
+
+.store-card {
+    background: var(--sam-card);
+    border: 1px solid var(--sam-border);
+    border-radius: 10px;
+    padding: 24px;
+    height: 100%;
+}
+
+.store-card h3 {
+    font-family: 'Fraunces', serif;
+    font-weight: 500;
+    color: var(--sam-ink);
+    margin-bottom: 12px;
+    font-size: 1.5rem;
+}
+
+.store-card address {
+    font-style: normal;
+    color: var(--sam-ink);
+    line-height: 1.7;
+    margin-bottom: 16px;
+    font-size: 0.95rem;
+}
+
+.store-contact p {
+    margin: 0 0 8px 0;
+    color: var(--sam-ink);
+    font-size: 0.9rem;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.store-contact a {
+    color: var(--sam-ink);
+    text-decoration: none;
+}
+
+.store-contact a:hover {
+    color: var(--sam-accent);
+}

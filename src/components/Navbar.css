@@ -1,0 +1,33 @@
+/* Navbar — minimal overrides */
+.pp-navbar {
+    background-color: var(--sam-bg) !important;
+    border-top: 1px solid var(--sam-border);
+    border-bottom: 1px solid var(--sam-border);
+    padding: 10px 0;
+}
+
+.pp-navbar .nav-link {
+    color: var(--sam-ink) !important;
+    font-weight: 500;
+    font-size: 0.9rem;
+    padding: 6px 14px !important;
+}
+
+.pp-navbar .nav-link:hover,
+.pp-navbar .nav-link.active {
+    color: var(--sam-accent) !important;
+}
+
+.pp-navbar .form-control {
+    border-radius: 6px;
+    font-size: 0.85rem;
+}
+
+.pp-navbar .form-control:focus {
+    box-shadow: none;
+    border-color: var(--sam-accent);
+}
+
+.pp-navbar .navbar-brand img {
+    border-radius: 4px;
+}

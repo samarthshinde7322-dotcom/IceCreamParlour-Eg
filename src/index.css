@@ -1,0 +1,95 @@
+/* Samarth's Icecream — simple theme */
+:root {
+  --sam-bg: #FAF6F0;
+  --sam-card: #FFFFFF;
+  --sam-ink: #1F1B16;
+  --sam-ink-soft: #6B6358;
+  --sam-accent: #B5651D;
+  --sam-border: #E5DED2;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+html, body {
+  font-family: 'Inter', system-ui, sans-serif;
+  background-color: var(--sam-bg);
+  color: var(--sam-ink);
+  min-height: 100vh;
+  font-size: 16px;
+  line-height: 1.55;
+}
+
+#root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Fraunces', serif;
+  font-weight: 500;
+  color: var(--sam-ink);
+  line-height: 1.2;
+  letter-spacing: -0.01em;
+}
+
+/* Buttons — Bootstrap-friendly overrides */
+.btn {
+  font-family: 'Inter', sans-serif !important;
+  font-weight: 500 !important;
+  border-radius: 6px !important;
+  padding: 9px 18px !important;
+  font-size: 0.9rem !important;
+  transition: background-color 0.15s ease, border-color 0.15s ease !important;
+}
+
+.btn-primary {
+  background-color: var(--sam-ink) !important;
+  border-color: var(--sam-ink) !important;
+  color: #fff !important;
+}
+
+.btn-primary:hover,
+.btn-primary:focus {
+  background-color: var(--sam-accent) !important;
+  border-color: var(--sam-accent) !important;
+  color: #fff !important;
+}
+
+.btn-warning {
+  background-color: var(--sam-accent) !important;
+  border-color: var(--sam-accent) !important;
+  color: #fff !important;
+}
+
+.btn-warning:hover,
+.btn-warning:focus {
+  background-color: #8E4D14 !important;
+  border-color: #8E4D14 !important;
+}
+
+.btn-outline-success {
+  color: var(--sam-ink) !important;
+  border-color: var(--sam-ink) !important;
+  background: transparent !important;
+}
+
+.btn-outline-success:hover {
+  background-color: var(--sam-ink) !important;
+  color: #fff !important;
+}
+
+.pp-section-title {
+  text-align: center;
+  font-family: 'Fraunces', serif !important;
+  font-size: clamp(1.8rem, 4vw, 2.4rem) !important;
+  font-weight: 500 !important;
+  color: var(--sam-ink) !important;
+  margin: 40px 0 24px;
+}
+
+.pp-price {
+  font-weight: 600;
+  color: var(--sam-ink);
+  font-size: 1rem;
+}

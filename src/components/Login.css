@@ -1,0 +1,39 @@
+/* Login card — minimal */
+.login-wrap {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 40px 16px;
+}
+
+.login-card {
+    background: var(--sam-card);
+    border: 1px solid var(--sam-border);
+    border-radius: 10px;
+    padding: 32px;
+    width: 100%;
+    max-width: 400px;
+}
+
+.login-card h2 {
+    font-family: 'Fraunces', serif;
+    font-weight: 500;
+    color: var(--sam-ink);
+    margin-bottom: 24px;
+    text-align: center;
+}
+
+.login-card .form-control {
+    border-radius: 6px;
+    padding: 10px 14px;
+}
+
+.login-card .form-control:focus {
+    box-shadow: none;
+    border-color: var(--sam-accent);
+}
+
+.login-card .btn-login {
+    width: 100%;
+}

@@ -1,0 +1,19 @@
+.footerWeb {
+    background-color: var(--sam-ink);
+    color: #fff;
+    padding: 32px 24px;
+    text-align: center;
+    margin-top: auto;
+}
+
+.footerWeb p {
+    color: rgba(255, 255, 255, 0.75);
+    margin-bottom: 8px;
+    font-size: 0.9rem;
+}
+
+.footerWeb .copyright {
+    font-size: 0.8rem;
+    color: rgba(255, 255, 255, 0.5);
+    margin-top: 12px;
+}

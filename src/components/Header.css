@@ -1,0 +1,22 @@
+.pp-header {
+    padding: 32px 24px 24px;
+    background-color: var(--sam-bg);
+    text-align: center;
+    border-bottom: 1px solid var(--sam-border);
+}
+
+.pp-brand {
+    font-family: 'Fraunces', serif;
+    font-weight: 500;
+    font-size: clamp(2rem, 5vw, 2.8rem);
+    color: var(--sam-ink);
+    margin: 0;
+    letter-spacing: -0.02em;
+}
+
+.pp-tagline {
+    font-family: 'Inter', sans-serif;
+    color: var(--sam-ink-soft);
+    margin-top: 8px;
+    font-size: 0.95rem;
+}
